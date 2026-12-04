@@ -45,7 +45,7 @@ import { layerOf } from './sim/cloth.js';
 const LINKS_OUT = {
   genzineers: 'https://genzineers.com/?utm_source=fashion-tool&utm_medium=app&utm_campaign=gft',
   tpd: 'https://thepotentialdropout.com/?utm_source=fashion-tool&utm_medium=app&utm_campaign=gft',
-  pd: 'https://potentialdropout.com/?utm_source=fashion-tool&utm_medium=app&utm_campaign=gft',
+  pd: 'https://thepotentialdropout.com/?utm_source=fashion-tool&utm_medium=app&utm_campaign=gft',
   licence: 'mailto:genzineers@gmail.com?subject=Commercial%20licence%20-%20Genzineers%20Fashion%20Tool',
   repo: 'https://github.com/the-potential-dropout/genzineers-fashion-tool',
 };
@@ -1124,7 +1124,7 @@ function showAbout() {
     h('p', {}, 'Design, simulate, assemble and produce clothing, hats, bags and jewelry. Real cloth physics (Rust/WebAssembly), real construction methods, and factory-ready files.'),
     h('ol', { class: 'steps-list' }, h('li', {}, h('b', {}, 'Style: '), 'pick a template, customise it, choose a size.'), h('li', {}, h('b', {}, 'Materials: '), 'fabric quality, blends, colour, dye, print, fill.'), h('li', {}, h('b', {}, 'Details: '), 'stitching, threads, buttons, trims, decorations.'), h('li', {}, h('b', {}, 'Make it: '), 'tech pack, patterns, BOM, supplier guide and RFQ emails.')),
     h('p', { class: 's', style: 'color:var(--muted)' }, 'Free for personal, educational and non-commercial use. Commercial use (email genzineers@gmail.com), including modified versions, requires a licence from Genzineers. © 2026 Genzineers. All rights reserved.'),
-    h('div', { class: 'chips' }, h('a', { class: 'btn sm', href: LINKS_OUT.genzineers, target: '_blank', rel: 'noopener' }, 'genzineers.com'), h('a', { class: 'btn sm', href: LINKS_OUT.tpd, target: '_blank', rel: 'noopener' }, 'thepotentialdropout.com'), h('a', { class: 'btn sm', href: LINKS_OUT.pd, target: '_blank', rel: 'noopener' }, 'potentialdropout.com'), h('a', { class: 'btn sm', href: LINKS_OUT.licence, target: '_blank', rel: 'noopener' }, 'Commercial licence'), h('a', { class: 'btn sm', href: LINKS_OUT.repo, target: '_blank', rel: 'noopener' }, 'Source code'))));
+    h('div', { class: 'chips' }, h('a', { class: 'btn sm', href: LINKS_OUT.genzineers, target: '_blank', rel: 'noopener' }, 'genzineers.com'), h('a', { class: 'btn sm', href: LINKS_OUT.tpd, target: '_blank', rel: 'noopener' }, 'thepotentialdropout.com'), h('a', { class: 'btn sm', href: LINKS_OUT.licence, target: '_blank', rel: 'noopener' }, 'Commercial licence'), h('a', { class: 'btn sm', href: LINKS_OUT.repo, target: '_blank', rel: 'noopener' }, 'Source code'))));
 }
 
 // ---------- manufacturing pack: every file a factory needs, in one ZIP ----------

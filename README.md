@@ -115,4 +115,4 @@ npm run cli -- help      # command line
 
 ## Made by Genzineers
 
-Want to learn to build and launch tools and products like this? → **[thepotentialdropout.com](https://thepotentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=gft)** · **[potentialdropout.com](https://potentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=gft)** · **[genzineers.com](https://genzineers.com/?utm_source=github&utm_medium=readme&utm_campaign=gft)**
+Want to learn to build and launch tools and products like this? → **[thepotentialdropout.com](https://thepotentialdropout.com/?utm_source=github&utm_medium=readme&utm_campaign=gft)** · **[genzineers.com](https://genzineers.com/?utm_source=github&utm_medium=readme&utm_campaign=gft)**
